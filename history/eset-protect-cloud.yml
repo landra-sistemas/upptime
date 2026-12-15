@@ -1,7 +1,7 @@
 url: https://integration.landrasoftware.com/eset_check
-status: down
-code: 500
-responseTime: 930
-lastUpdated: 2026-12-15T06:53:45.636Z
+status: up
+code: 200
+responseTime: 686
+lastUpdated: 2026-12-15T16:28:07.650Z
 startTime: 2025-05-22T14:41:20.612Z
 generator: Upptime <https://github.com/upptime/upptime>
