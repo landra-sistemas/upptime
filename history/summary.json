@@ -5,15 +5,15 @@
     "icon": "https://dash.landrasoftware.com/data/userTabs/favicon.png",
     "slug": "landra-website",
     "status": "down",
-    "uptime": "98.83%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.03%",
-    "uptimeYear": "98.11%",
+    "uptime": "98.82%",
+    "uptimeDay": "90.91%",
+    "uptimeWeek": "98.70%",
+    "uptimeMonth": "97.73%",
+    "uptimeYear": "98.09%",
     "time": 4205,
     "timeDay": 10799,
     "timeWeek": 8870,
-    "timeMonth": 8069,
+    "timeMonth": 8104,
     "timeYear": 4285,
     "dailyMinutesDown": {
       "2026-06-27": 232,
@@ -78,7 +78,7 @@
       "2026-11-14": 178,
       "2026-12-10": 84,
       "2026-12-09": 779,
-      "2026-12-19": 0
+      "2026-12-19": 131
     }
   },
   {
@@ -95,7 +95,7 @@
     "time": 991,
     "timeDay": 864,
     "timeWeek": 938,
-    "timeMonth": 1046,
+    "timeMonth": 1047,
     "timeYear": 981,
     "dailyMinutesDown": {
       "2026-01-23": 113,
@@ -160,7 +160,7 @@
     "time": 310,
     "timeDay": 419,
     "timeWeek": 437,
-    "timeMonth": 540,
+    "timeMonth": 545,
     "timeYear": 375,
     "dailyMinutesDown": {
       "2026-02-05": 113,
@@ -184,7 +184,7 @@
     "time": 1005,
     "timeDay": 570,
     "timeWeek": 591,
-    "timeMonth": 676,
+    "timeMonth": 677,
     "timeYear": 987,
     "dailyMinutesDown": {
       "2026-02-05": 59,
@@ -212,15 +212,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.portaleolico.com.ico",
     "slug": "gas-natural-clientes",
     "status": "down",
-    "uptime": "91.37%",
+    "uptime": "91.36%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "86.16%",
+    "uptimeYear": "86.13%",
     "time": 1089,
     "timeDay": 587,
     "timeWeek": 638,
-    "timeMonth": 771,
+    "timeMonth": 769,
     "timeYear": 1235,
     "dailyMinutesDown": {
       "2026-04-28": 438,
@@ -281,7 +281,7 @@
       "2026-08-25": 43,
       "2026-09-10": 205,
       "2026-09-18": 252,
-      "2026-12-19": 128,
+      "2026-12-19": 259,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -369,7 +369,7 @@
     "time": 611,
     "timeDay": 442,
     "timeWeek": 483,
-    "timeMonth": 574,
+    "timeMonth": 575,
     "timeYear": 612,
     "dailyMinutesDown": {
       "2026-04-23": 551,
@@ -392,7 +392,7 @@
     "time": 695,
     "timeDay": 505,
     "timeWeek": 560,
-    "timeMonth": 651,
+    "timeMonth": 649,
     "timeYear": 681,
     "dailyMinutesDown": {}
   },
@@ -410,7 +410,7 @@
     "time": 905,
     "timeDay": 690,
     "timeWeek": 813,
-    "timeMonth": 819,
+    "timeMonth": 818,
     "timeYear": 867,
     "dailyMinutesDown": {
       "2026-02-22": 22,
@@ -435,7 +435,7 @@
     "time": 689,
     "timeDay": 853,
     "timeWeek": 1216,
-    "timeMonth": 1028,
+    "timeMonth": 1027,
     "timeYear": 735,
     "dailyMinutesDown": {
       "2026-02-05": 59,
@@ -474,7 +474,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/integration.landrasoftware.com.ico",
     "slug": "eset-protect-cloud",
     "status": "up",
-    "uptime": "89.57%",
+    "uptime": "89.58%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "94.30%",
     "uptimeMonth": "87.90%",
@@ -482,7 +482,7 @@
     "time": 656,
     "timeDay": 756,
     "timeWeek": 769,
-    "timeMonth": 879,
+    "timeMonth": 878,
     "timeYear": 688,
     "dailyMinutesDown": {
       "2026-01-26": 658,
@@ -608,7 +608,7 @@
     "time": 1483,
     "timeDay": 1270,
     "timeWeek": 1236,
-    "timeMonth": 1464,
+    "timeMonth": 1462,
     "timeYear": 1483,
     "dailyMinutesDown": {
       "2026-07-22": 94,
