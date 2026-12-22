@@ -30,8 +30,8 @@ sites:
 
   - name: Synology C2 Identity
     url: https://integration.landrasoftware.com/synology_check?filter=Identity
-  - name: Synology C2 Password
-    url: https://integration.landrasoftware.com/synology_check?filter=Password
+  - name: Vaultwarden
+    url: https://vault.landrasoftware.com
   - name: ESET Protect Cloud
     url: https://integration.landrasoftware.com/eset_check
     
