@@ -22,10 +22,6 @@ sites:
     url: https://www.portaleolico.com
   - name: Ypsofact (Clientes)
     url: https://ypsofact.landrasoftware.com/
-  - name: Microviable (Clientes)
-    url: https://microbiota.microviable.com/
-  - name: Uriach (Clientes)
-    url: https://uriach.landrasoftware.com/
   - name: Oficina (WAN)
     url: https://oficina.landrasistemas.net/
     __dangerous__insecure: true
